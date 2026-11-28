@@ -34449,7 +34449,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "parasites-of-desire",
  "platform": "idrama",
  "episodes": 13,
- "cover": "https://watchdramareels.com/k/513077-720.webp",
+ "cover": "https://i.postimg.cc/sgh9WHD9/360.webp",
  "description": "Watch all 13 episodes of Parasites of Desire free online. It knows what you crave. An alien parasite awakens humanity’s deepest desires—and every secret…",
  "about": "Watch all 13 episodes of Parasites of Desire free online. It knows what you crave. An alien parasite awakens humanity’s deepest desires—and every secret…",
  "genres": [],
