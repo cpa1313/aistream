@@ -115450,7 +115450,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "slutty-holidays-s1-anyreel",
  "platform": "anyreel",
  "episodes": 20,
- "cover": "https://i.postimg.cc/kgSTqpxb/1053139.webp",
+ "cover": "https://i.postimg.cc/7h2jdMn3/native-a31cc38159ca8dc155e5dc4ae508c511f9f3101fa45b339a2a2e53ac8f6e848b.webp",
  "description": "Every episode of SLUTTY HOLIDAYS s1, a drama reel spanning 20 episodes from AnyReel, is free to watch. The full series is available to watch. No coins, nothing to unlock or install: each short episode opens right in your browser.",
  "about": "",
  "genres": [],
