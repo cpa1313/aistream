@@ -118837,7 +118837,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "run-baby-run",
  "platform": "mymuse",
  "episodes": 72,
- "cover": "https://watchdramareels.com/k/369289-720.webp",
+ "cover": "https://dramadog.app/c/33604.webp",
  "description": "Every episode of Run, Baby, Run, a drama reel spanning 72 episodes from My Muse, is free to watch. The full series is available to watch. No coins, nothing to unlock or install: each short episode opens right in your browser.",
  "about": "",
  "genres": [],
