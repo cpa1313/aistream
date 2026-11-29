@@ -4965,7 +4965,7 @@ window.DB_DRAMAS_P2.push(
 "https://canbari.com/share/direct/af190019-e9f2-4de5-a869-30c527a7d188.mp4",
 "https://canbari.com/share/direct/56ba9928-212f-4891-bded-841c6e139e97.mp4",
 "https://canbari.com/share/direct/2c0abfa6-014c-45fb-b389-172f8bc1c7c5.mp4",
-"https://streamable.com/f2452d?loop=0",
+"https://canbari.com/share/direct/a25b25a9-9b4c-4bb8-a109-511877aef816.mp4",
 "https://streamable.com/841qdb?loop=0",
 "https://streamable.com/p33agn?loop=0",
 "https://streamable.com/wvlvy0?loop=0",

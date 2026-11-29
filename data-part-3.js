@@ -174,7 +174,7 @@ window.DB_DRAMAS_P3.push(
  "id": 2,
  "title": "The American Tenant",
  "slug": "the-american-tenant",
- "platform": "ngungu",
+ "platform": "spicydrama.stream",
  "episodes": 30,
  "cover": "https://i.postimg.cc/kgSTqpxb/1053139.webp",
  "description": "A landlord exploits rent to sexually coerce multiple female tenants into a cycle of abuse.",
@@ -185,7 +185,7 @@ window.DB_DRAMAS_P3.push(
  "rating": null,
  "releaseDate": "",
  "dubbed": false,
- "source": "ngungu",
+ "source": "spicydrama.stream",
  "urls": [
   "https://streamable.com/8am9y2?loop=0",
   "https://streamable.com/52f5il?loop=0",
@@ -213,10 +213,10 @@ window.DB_DRAMAS_P3.push(
   "https://streamable.com/49s3u3?loop=0",
   "https://streamable.com/d9tk4j?loop=0",
   "https://streamable.com/e26viy?loop=0",
-  "https://streamable.com/oaqxcc?loop=0",
-  "https://streamable.com/r1fohf?loop=0",
-  "https://streamable.com/0356fa?loop=0",
-  "https://streamable.com/z8xqhc?loop=0"
+  "https://canbari.com/share/direct/3418b7d8-277f-471e-abfa-22c7fe3f10a5.mp4",
+"https://canbari.com/share/direct/1fa12f18-633b-418f-844b-34dfd814de3f.mp4",
+"https://canbari.com/share/direct/277ca56a-b027-44f6-9b13-460fa96e316b.mp4",
+"https://canbari.com/share/direct/ad9a3a29-9538-4f5f-9312-83530e4a6c68.mp4"
  ],
  "dateAdded": "2026-11-28T09:25:36Z"
 },
