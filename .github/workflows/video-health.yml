@@ -1,0 +1,57 @@
+# Daily video health check for fulldrama.stream — Popular pages 1-5 scope
+#
+# Replicates the site's Popular sort (view counts from Firebase, ties broken
+# by newest-first catalog order), selects the top 100 titles (5 pages x 20),
+# probes EVERY episode URL of those titles, and writes health-report.html at
+# the repo root — REPLACING the previous report, no history kept. The commit
+# publishes it at:
+#     https://fulldrama.stream/health-report.html
+#
+# Runs daily at 06:10 UTC (staggered from the spicydrama checker) and can be
+# triggered manually from the Actions tab ("Run workflow").
+
+name: Daily Video Health Check (Popular p1-5)
+
+on:
+  schedule:
+    - cron: '10 6 * * *'   # daily 06:10 UTC
+  workflow_dispatch: {}    # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fulldrama-video-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90   # ~100 titles x dozens of episodes each
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Probe Popular pages 1-5 episode URLs
+        run: |
+          python -I scripts/check_videos.py | tee check-output.log
+          LINE=$(grep -oE 'ALIVE=[0-9]+ DEAD=[0-9]+ BLOCKED=[0-9]+ TIMEOUT=[0-9]+' check-output.log | tail -1)
+          echo "SUMMARY=$LINE" >> "$GITHUB_ENV"
+          rm check-output.log
+
+      - name: Commit fresh report (replaces the previous one)
+        run: |
+          git config user.name "video-health-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add health-report.html
+          if git diff --cached --quiet; then
+            echo "No report changes — nothing to commit."
+          else
+            git commit -m "Video health check $(date -u +%Y-%m-%d): ${{ env.SUMMARY }} [skip actions]"
+            git push
+          fi
