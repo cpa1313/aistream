@@ -86,7 +86,7 @@ window.DB_DRAMAS_P3.push(
   "",
   "https://v-mps.crazymaplestudios.com/vod-112094/00ce09e79d5071f1b1084076d1d30102/3148db1ac312427589947a2e03ee941e-9a363423f024e157cb6fa8314a5771e4-ld.m3u8",
   "https://goodshort.goodbos.online/hls/73770034?bookId=31001956291&q=720p",
-   "https://goodshort.goodbos.online/hls/73770035?bookId=31001956291&q=720p",
+  "https://goodshort.goodbos.online/hls/73770035?bookId=31001956291&q=720p",
   "https://v-mps.crazymaplestudios.com/vod-112094/80ce2bea9d5071f180584077c0c30102/777261caca5342769c9ae7b95cc16052-468d98a25e0822704ea98f4e1bd286df-ld.m3u8"
  ],
  "dateAdded": "2026-11-30T12:21:33Z"
