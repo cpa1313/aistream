@@ -1,6 +1,53 @@
 window.DB_DRAMAS_P3=window.DB_DRAMAS_P3||[];
 window.DB_DRAMAS_P3.push(
 {
+ "id": 8,
+ "title": "My Mother Left Me With Her Five Best Friends",
+ "slug": "my-mother-left-me-with-her-five-best-friends",
+ "platform": "spicydrama.stream",
+ "episodes": 27,
+ "cover": "https://i.postimg.cc/GpBRptBQ/1311918.webp",
+ "description": "Ziqian, 20, moves into his late mother's house—and her five best friends.",
+ "about": "",
+ "genres": [
+  "Spicy"
+ ],
+ "rating": null,
+ "releaseDate": "",
+ "dubbed": false,
+ "source": "spicydrama.stream",
+ "urls": [
+  "https://streamable.com/pt9wx8?loop=0",
+  "https://streamable.com/wwsdmb?loop=0",
+  "https://streamable.com/vzfw7k?loop=0",
+  "https://streamable.com/03kxwn?loop=0",
+  "https://streamable.com/81dyz1?loop=0",
+  "https://streamable.com/fiogtz?loop=0",
+  "https://streamable.com/j855id?loop=0",
+  "https://streamable.com/yp938p?loop=0",
+  "https://streamable.com/83s736?loop=0",
+  "https://streamable.com/sclvy2?loop=0",
+  "https://streamable.com/wijyfg?loop=0",
+  "https://streamable.com/0iciwn?loop=0",
+  "https://streamable.com/3ahs9d?loop=0",
+  "https://streamable.com/sa6ahx?loop=0",
+  "https://streamable.com/ii3gar?loop=0",
+  "https://streamable.com/6iwn2k?loop=0",
+  "https://streamable.com/t9oskt?loop=0",
+  "https://streamable.com/w2cur8?loop=0",
+  "https://streamable.com/pl36ot?loop=0",
+  "https://streamable.com/apg7jh?loop=0",
+  "https://streamable.com/q5ts74?loop=0",
+  "https://streamable.com/b6lvf0?loop=0",
+  "https://streamable.com/lecu02?loop=0",
+  "https://streamable.com/0axrla?loop=0",
+  "https://streamable.com/gf3kc7?loop=0",
+  "https://streamable.com/sgf3x3?loop=0",
+  "https://streamable.com/w4v4t4?loop=0"
+ ],
+ "dateAdded": "2026-11-30T16:50:04.602Z"
+},
+{
  "id": 172938,
  "title": "My Immortal Love",
  "slug": "my-immortal-love",
