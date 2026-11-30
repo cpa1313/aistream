@@ -8,7 +8,7 @@ window.DB_DRAMAS_P3.push(
   "platform": "goodshort",
   "episodes": 55,
   "cover": "https://acf.goodshort.com/videobook/202611/cover-4Ejvd8ABe4.jpg?w=384",
-  "description": "Trapped in a deadly time loop at an amusement park, Ethan discovers that his girlfriend is cheating on him with his best friend. Armed with memories of every death, he plays the lovesick fool, letting the greedy traitors seal their own fate across four deadly attractions.",
+  "description": "Trapped in a deadly time loop at an amusement park, Ethan discovers that his girlfriend is cheating on him with his best friend. Armed with memories of every death, he plays the lovesick fool, letting the greedy traitors seal their own fate across four deadly attractions..",
   "about": "",
   "genres": [
    {
