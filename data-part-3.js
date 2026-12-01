@@ -198429,10 +198429,10 @@ window.DB_DRAMAS_P3.push(
  "dateAdded": "2026-11-17T08:07:53Z"
 },
 {
- "id": "31440",
- "title": "Don&#039;t Mess With Madam CEO",
+ "id": 31440,
+ "title": "Don't Mess With Madam CEO",
  "slug": "dont-mess-with-madam-ceo",
- "platform": "dramaticaiaso",
+ "platform": "dramadog",
  "episodes": 39,
  "cover": "https://dramadog.app/c/31440.webp",
  "description": "Sophia Vanderbilt, CEO of Vanderbilt Global Group, and Ethan Roth, CEO of Roth Group, came together through a… All 39 episodes free, no ads, no sign-up.",
@@ -198441,7 +198441,7 @@ window.DB_DRAMAS_P3.push(
  "rating": null,
  "releaseDate": "",
  "dubbed": false,
- "source": "dramaticaiaso",
+ "source": "dramadog",
  "urls": [
   "https://v-mps.crazymaplestudios.com/vod-112094/e098caf2d11871f18fc5e6f6c55a0102/757d90585257458c8d17aae1165e4d97-50780230d50324ea6946907513bc0eb0-sd.m3u8",
   "https://v-mps.crazymaplestudios.com/vod-112094/50c2ebecd11871f1b7bee7e7f57a0102/cc7602a5439b41d9ac6c03e73d2e18c8-4d62eed1ef1f986d97f45bfe73b0009b-sd.m3u8",
