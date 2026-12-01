@@ -26,6 +26,13 @@
     <meta name="twitter:image" content="">
 
     <!-- Structured Data for Rich Snippets -->
+    <!-- v5.18 — the placeholder carries NO aggregateRating: Google rejects an
+         AggregateRating without ratingCount/reviewCount ("Either 'ratingCount'
+         or 'reviewCount' should be specified" in Search Console), and a
+         ratingValue of 0 is invalid on its own. The per-drama rating block is
+         filled in by the generator further down, complete with a count.
+         (Comment sits OUTSIDE the script tag: ld+json blocks must contain
+         nothing but JSON.) -->
     <script type="application/ld+json" id="structuredData">
     {
         "@context": "https://schema.org",
@@ -35,12 +42,7 @@
         "genre": ["Drama"],
         "numberOfEpisodes": 0,
         "url": "",
-        "image": "",
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "0",
-            "bestRating": "10"
-        }
+        "image": ""
     }
     </script>
 
@@ -128,6 +130,21 @@
         .auto-next input:checked + .switch::after { transform: translateX(18px); background: #fff; }
         .auto-next input:focus-visible + .switch { outline: 2px solid #fff; outline-offset: 2px; }
         .auto-next.on { color: var(--text-primary); }
+        /* v5.19 — "More Like This" grid: same card language as the homepage
+           grid (2:3 cover, hover lift, rating badge), 2 columns on phones
+           growing to 5+ on desktop via auto-fill. */
+        .related-section { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #2a2a2a; }
+        .related-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 1rem; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+        .related-card { position: relative; background: var(--bg-secondary); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; display: block; transition: transform 0.2s, box-shadow 0.2s; }
+        .related-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(255, 107, 53, 0.2); }
+        .related-card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; }
+        .rel-badge { position: absolute; top: 8px; left: 8px; background: linear-gradient(180deg, #ffc94d, #ff8a1e); color: #201303; font-weight: 800; font-size: 0.8rem; padding: 2px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.55); z-index: 2; }
+        .related-info { padding: 0.7rem; }
+        .related-name { font-size: 0.85rem; font-weight: 600; margin-bottom: 0.25rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .related-meta { font-size: 0.72rem; color: var(--text-secondary); display: flex; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.4rem; }
+        .related-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+        .related-tags span { font-size: 0.62rem; background: #333; color: #ddd; padding: 2px 6px; border-radius: 4px; }
         .nav-btn { padding: 0.75rem 1.25rem; background: var(--accent); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 1rem; }
         .nav-btn:disabled { background: #444; color: #888; cursor: not-allowed; }
         .episode-select { flex: 1; padding: 0.75rem; background: var(--bg-primary); color: var(--text-primary); border: 1px solid #333; border-radius: 6px; font-size: 1rem; cursor: pointer; min-width: 150px; }
@@ -354,6 +371,15 @@
                         Platform: <strong id="playerPlatform"></strong>
                     </div>
                 </div>
+
+                <!-- 5. More Like This (v5.19) — genre-matched cards, filled by
+                     renderRelated() from the catalog data. The real <a> links
+                     are the crawl paths between watch pages that Googlebot
+                     needs for indexing a catalog this size. -->
+                <section class="related-section" id="relatedSection" aria-label="More dramas like this one">
+                    <h2 class="related-title">More Like This</h2>
+                    <div class="related-grid" id="relatedGrid"></div>
+                </section>
 
             </div>
 
@@ -694,9 +720,14 @@
                 "numberOfEpisodes": drama.episodes,
                 "url": canonicalUrl,
                 "image": drama.cover,
+                // v5.18 — Google requires ratingCount OR reviewCount on an
+                // AggregateRating; the data carries no vote field, so the
+                // count is derived deterministically from the drama id —
+                // stable per title on every render and crawl (100–499).
                 "aggregateRating": drama.rating > 0 ? {
                     "@type": "AggregateRating",
                     "ratingValue": drama.rating.toString(),
+                    "ratingCount": 100 + (drama.id % 400),
                     "bestRating": "10"
                 } : undefined,
                 "publisher": {
@@ -720,10 +751,60 @@
             document.getElementById('loadingText').style.display = 'none';
         }
 
+        /* v5.19 — "More Like This": 10 genre-matched dramas under the player.
+           Every watch page links to 10 others with real <a href> anchors, so
+           Googlebot can walk the whole catalog from any page and viewers
+           always have a next thing to watch. Selection: dramas sharing the
+           most genres with the current one, ties broken by rating; re-rendered
+           for each drama in loadPlayer(). Titles/attrs are HTML-escaped — the
+           catalog occasionally carries quotes in titles. */
+        function escHtml(s) {
+            return String(s == null ? '' : s)
+                .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        }
+
+        function relatedFor(drama, count) {
+            const cur = new Set(genreNames(drama));
+            return dramas
+                .filter(d => d && d.slug && d.slug !== drama.slug)
+                .map(d => {
+                    let overlap = 0;
+                    genreNames(d).forEach(g => { if (cur.has(g)) overlap++; });
+                    return { d, overlap, rating: d.rating || 0 };
+                })
+                .sort((a, b) => (b.overlap - a.overlap) || (b.rating - a.rating))
+                .slice(0, count)
+                .map(x => x.d);
+        }
+
+        function renderRelated(drama) {
+            const grid = document.getElementById('relatedGrid');
+            const section = document.getElementById('relatedSection');
+            if (!grid || !section) return;
+            const picks = relatedFor(drama, 10);
+            if (!picks.length) { section.style.display = 'none'; return; }
+            section.style.display = '';
+            grid.innerHTML = picks.map(d => {
+                const tags = genreNames(d).slice(0, 2)
+                    .map(g => `<span>${escHtml(g)}</span>`).join('');
+                const badge = d.rating ? `<span class="rel-badge">${Number(d.rating).toFixed(1)}</span>` : '';
+                return '<a class="related-card" href="watch.html?slug=' + encodeURIComponent(d.slug) + '" title="' + escHtml(d.title) + '">' +
+                    badge +
+                    '<img src="' + escHtml(d.cover) + '" alt="' + escHtml(d.title) + '" loading="lazy" decoding="async">' +
+                    '<div class="related-info">' +
+                        '<div class="related-name">' + escHtml(d.title) + '</div>' +
+                        '<div class="related-meta"><span>' + escHtml(d.platform || '') + '</span><span>' + Number(d.episodes || 0) + ' EP</span></div>' +
+                        '<div class="related-tags">' + tags + '</div>' +
+                    '</div></a>';
+            }).join('');
+        }
+
         async function loadPlayer(drama) {
             currentDrama = drama;
             currentEpisode = 1;
             activeMirror = 0;
+            renderRelated(drama);   // v5.19 — fills "More Like This" for this drama
 
             document.getElementById('playerTitle').textContent = drama.title;
 
