@@ -16240,7 +16240,7 @@ window.DB_DRAMAS_P3.push(
 },
 {
  "id": "31806",
- "title": "The Mafia Boss&#039;s Unexpected Bride",
+ "title": "The Mafia Boss's Unexpected Bride",
  "slug": "the-mafia-bosss-unexpected-bride",
  "platform": "dramaticaiaso",
  "episodes": 52,
