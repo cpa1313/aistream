@@ -1027,6 +1027,7 @@
             // audio; hiding it alone would leave the episode running.
             const frame = document.getElementById('embedPlayer');
             document.querySelector('.video-wrapper').classList.remove('embed-active');
+            syncBigPlay();   // v5.20 — restore the native overlay state when leaving an embed
             document.getElementById('videoPlayer').style.display = '';
             if (frame) {
                 frame.style.display = 'none';
@@ -1036,7 +1037,16 @@
         }
         function playEmbed(url) {
             const frame = document.getElementById('embedPlayer');
-            document.querySelector('.video-wrapper').classList.add('embed-active');
+            const wrap = document.querySelector('.video-wrapper');
+            wrap.classList.add('embed-active');
+            // v5.20 — generic embeds (YouTube/Vimeo/Dailymotion) bring their
+            // own play UI inside the iframe: drop the native-video big-play
+            // overlay, which would otherwise sit on the iframe forever — the
+            // <video> element stays empty here, so it is always "paused" and
+            // syncBigPlay() never clears the class on its own. Streamable
+            // links are unaffected: they resolve to native mp4/hls playback
+            // and keep the click-to-start gate.
+            wrap.classList.remove('paused');
             document.getElementById('videoPlayer').style.display = 'none';
             frame.style.display = 'block';   // CSS default is none; '' would not unhide it
             let settled = false;
