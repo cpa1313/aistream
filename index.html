@@ -426,6 +426,7 @@
             <button class="sort-tab" data-sort="new" onclick="setSort('new')">✨ New</button>
             <button class="sort-tab active" data-sort="popular" onclick="setSort('popular')">🔥 Popular</button>
             <button class="sort-tab" data-sort="rankings" onclick="setSort('rankings')">🏆 Ratings</button>
+            <button class="sort-tab" data-genre="BoyLove" onclick="setGenre('BoyLove')">💙 BoyLove</button>
         </div>
         <h2 id="sectionTitle" style="margin-bottom: 1.5rem;">Popular Dramas</h2>
         <div class="drama-grid" id="dramaGrid"></div>
@@ -578,14 +579,34 @@
         function setSort(s) {
             if (!SORT_LABELS[s]) return;
             currentSort = s;
+            // The tab row switches views, so leaving a genre view via a sort
+            // tab clears the genre filter (chips can re-apply it afterwards).
+            if (currentGenre) {
+                currentGenre = '';
+                const gurl = new URL(location.href);
+                gurl.searchParams.delete('genre');
+                history.replaceState(null, '', gurl);
+                updateGenreBar();
+            }
             if (window.siteCounter) window.siteCounter.countTab(s);   // v5.13 — one count per tab open, no IP dedup
             currentPage = 1;
             const url = new URL(location.href);
             if (s === 'popular') { url.searchParams.delete('sort'); } else { url.searchParams.set('sort', s); }
             history.replaceState(null, '', url);
-            document.querySelectorAll('#sortTabs .sort-tab').forEach(b => b.classList.toggle('active', b.dataset.sort === s));
+            syncSortTabs(s);
             renderHome();
             window.scrollTo(0, 0);
+        }
+
+        // One source of truth for which tab in #sortTabs is lit: while a genre
+        // filter is active the matching genre tab (data-genre) wins and the
+        // sort tabs stay unlit; otherwise the sort tabs behave as before.
+        function syncSortTabs(s) {
+            const sort = s || currentSort;
+            document.querySelectorAll('#sortTabs .sort-tab').forEach(b =>
+                b.classList.toggle('active', b.dataset.genre
+                    ? b.dataset.genre === currentGenre
+                    : !currentGenre && b.dataset.sort === sort));
         }
 
         // Genres with at least this many titles get a chip in the bar;
@@ -654,6 +675,7 @@
             const url = new URL(location.href);
             if (g) { url.searchParams.set('genre', g); } else { url.searchParams.delete('genre'); }
             history.replaceState(null, '', url);
+            syncSortTabs();
             updateGenreBar();
             renderHome();
             window.scrollTo(0, 0);
@@ -812,9 +834,11 @@
             const params = new URLSearchParams(location.search);
             const wanted = params.get('genre');
             if (wanted) {
-                const w = wanted.toLowerCase();
-                const exists = dramas.some(d => genreNames(d).some(g => g.toLowerCase() === w));
-                if (exists) currentGenre = wanted;
+                // Accept the deep link even if nothing is tagged yet (e.g.
+                // ?genre=BoyLove before the catalog has BoyLove titles) —
+                // the grid then shows its empty state instead of silently
+                // ignoring the tab the visitor clicked.
+                currentGenre = wanted;
             }
             const wantedSearch = params.get('search');
             if (wantedSearch) {
@@ -831,8 +855,8 @@
             const wantedSort = params.get('sort');
             if (wantedSort && SORT_LABELS[wantedSort]) {
                 currentSort = wantedSort;
-                document.querySelectorAll('#sortTabs .sort-tab').forEach(b => b.classList.toggle('active', b.dataset.sort === wantedSort));
             }
+            syncSortTabs();
             // Highlight the active New/Ratings nav link
             document.querySelectorAll('#mainNav .nav-link').forEach(a => {
                 const s = a.search ? new URLSearchParams(a.search).get('sort') : null;
