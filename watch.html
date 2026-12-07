@@ -523,7 +523,11 @@
         // v5.6.1 — added the dramadog /new CDN families (all verified bare-200,
         // no Referer gate): they send no ACAO so the browser can't fetch them
         // direct — everything here goes through proxy2 /?u= server-side.
-        const SEGMENT_PROXY_HOSTS = ['zshipricf.farsunpteltd.net', 'v.73920582.xyz', 'v.73920583.xyz', 'static.livoshort.com', 'static.miraluneshort.com', 'static.miralunedrama.com', 'static.cinerrashort.com', 'static.rivoshort.com', 'static.versevoyagetv.com', 'video-v1.mydramawave.com', 'v-mps.crazymaplestudios.com', 'acdn-v-us.stardust-tv.com', 'acdn-v.stardust-tv.com', 'cdn.my-muse.ai', 'dirjqbe1kaah2.cloudfront.net', 'cdn2.nsstorage.space'];
+        // v5.7.2 (2026-12-07) — v.dramadog.app (the current flickreels/stardust
+        // scrape family, ~18k urls) now 403s real browsers outright, so it
+        // joins the proxy list too. v.dramabear.app still plays direct (200)
+        // and stays off the list to save worker quota.
+        const SEGMENT_PROXY_HOSTS = ['zshipricf.farsunpteltd.net', 'v.73920582.xyz', 'v.73920583.xyz', 'v.dramadog.app', 'dramadog.app', 'static.livoshort.com', 'static.miraluneshort.com', 'static.miralunedrama.com', 'static.cinerrashort.com', 'static.rivoshort.com', 'static.versevoyagetv.com', 'video-v1.mydramawave.com', 'v-mps.crazymaplestudios.com', 'acdn-v-us.stardust-tv.com', 'acdn-v.stardust-tv.com', 'cdn.my-muse.ai', 'dirjqbe1kaah2.cloudfront.net', 'cdn2.nsstorage.space'];
         // Fresh-link resolver (worker v3): for dramadunyam-sourced titles whose
         // stored links carry short-lived signatures (gorogoro auth_keys die
         // ~2h after scrape), watch.html adds WORKER/dun/{id}/{ep} as the LAST
