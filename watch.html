@@ -578,6 +578,17 @@
             return Array.from({ length: count }, (_, i) => `${RBASE}/${currentDrama.id}/${i + 1}`);
         }
 
+        // v5.7.3 — dramadog family (the current flickreels/stardust scrape CDN):
+        // its WAF blocks Cloudflare Workers AND cross-origin browser fetches, so
+        // playback prefers the home-baked same-origin mp4 mirror (chunk-dd*.js)
+        // when one has been baked; the stored urls stay as fallback.
+        function isDdFamily(drama) {
+            return (drama.urls || []).some((u) => {
+                try { return /(^|\.)(dramadog|dramabear)\.app$/i.test(new URL(u, location.href).hostname); }
+                catch { return false; }
+            });
+        }
+
         async function resolveSources(drama) {
             let base = null;
             // v5.5.3 — baked-dun links (eps/chunk-dun*.js, fresh from
@@ -600,6 +611,25 @@
                     if (resolver) base.push(resolver);  // fresh-link fallback for eps beyond the bake
                     return base;
                 }
+            }
+            // v5.7.3 — baked-dd links (eps/chunk-dd*.js from bake_dd_from_home.mjs)
+            // outrank the stored urls for the dramadog family: the re-hosted
+            // same-origin mp4s play first (no CORS, no worker quota); stored urls
+            // remain as a fallback mirror. Null slots in the bake (episodes that
+            // failed to bake) are skipped per-episode by candidatesFor().
+            if (isDdFamily(drama)) {
+                try {
+                    await loadChunkScript('dd');
+                    const no = window.DB_EPS_DD_INDEX && window.DB_EPS_DD_INDEX[drama.slug];
+                    if (no) { try { await loadChunkScript('dd-' + no); } catch (e) { /* index pointed here; ignore */ } }
+                } catch (e) { /* no baked dd chunks uploaded yet */ }
+                const recDd = window.DB_EPS[drama.slug];
+                if (Array.isArray(recDd) && recDd.length) {
+                    const baked = Array.isArray(recDd[0]) ? recDd : [recDd];
+                    currentDrama = drama;
+                    return drama.urls && drama.urls.length ? [...baked, drama.urls] : baked;
+                }
+                // nothing baked → fall through to the original chain (stored urls)
             }
             if (drama.urls && drama.urls.length) {
                 base = [drama.urls];
