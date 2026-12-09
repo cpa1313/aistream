@@ -13,8 +13,8 @@ window.DB_DRAMAS_P4.push(
  "rating": 0,
  "releaseDate": "",
  "urls": [
-  "https://v.73920583.xyz/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep1.m3u8",
-  "https://v.73920583.xyz/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep2.m3u8",
+  "https://v.dramabear.app/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep1.m3u8",
+  "https://v.dramabear.app/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep2.m3u8",
   "https://v.dramadog.app/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep3.m3u8",
   "https://v.dramadog.app/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep4.m3u8",
   "https://v.dramadog.app/hls/flickreels/a-10k-dinner-bill-it-cost-them-60m/ep5.m3u8",
