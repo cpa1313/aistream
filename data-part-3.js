@@ -207410,7 +207410,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "after-giving-birth-to-six-dragonborns-i-became-the-dragon-queen-dramabox",
  "platform": "dramabox",
  "episodes": 51,
- "cover": "https://imgup.uk/i/fUkaV9pq.png",
+ "cover": "https://imgup.uk/i/igVSp1Ot.webp",
  "description": "Betrayed by her half-sister and fiancé, half-fairy Lois escapes a death trap and spends one spellbound night with Soren, the cold Dragon King. Years later, she is a lowly servant secretly raising the six dragon babies born of that night, until her boldest son mails himself to \"Daddy.\" Now the king…",
  "about": "",
  "genres": [],
