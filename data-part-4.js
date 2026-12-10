@@ -52,7 +52,7 @@ window.DB_DRAMAS_P4.push(
   "id": 10955,
   "title": "Oops, I Sexted the Wrong Alpha Watch Online",
   "slug": "oops-i-sexted-the-wrong-alpha",
-  "platform": "dramabear",
+  "platform": "usobear",
   "episodes": 54,
   "cover": "https://dramabear.app/c/10955.webp",
   "description": "At Werewolf Academy, Mia is mocked for being the only student without a wolf spirit. Secretly crushing on… First 15 episodes free. No popups, no app, no sign-up.",
@@ -61,7 +61,7 @@ window.DB_DRAMAS_P4.push(
   "rating": null,
   "releaseDate": "",
   "dubbed": false,
-  "source": "dramabear",
+  "source": "usobear",
   "urls": [
    "https://video-v1.mydramawave.com/vt/46403c07-a92b-4ea1-8431-ab8fe9c91500/h264-5bf6be95-e23c-4284-96e2-d384212ae64d.m3u8",
    "https://video-v1.mydramawave.com/vt/2b5a7442-6937-4578-b55f-e8dc48df1e29/h264-06137bb5-3ff4-4002-a2f8-f6828b6c670e.m3u8",
