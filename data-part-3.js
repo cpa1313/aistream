@@ -100124,7 +100124,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "the-american-tenant",
  "platform": "spicydrama.stream",
  "episodes": 30,
- "cover": "https://i.postimg.cc/kgSTqpxb/1053139.webp",
+ "cover": "https://imgup.uk/i/rMWLxxVi.webp",
  "description": "A landlord exploits rent to sexually coerce multiple female tenants into a cycle of abuse.",
  "about": "",
  "genres": [
