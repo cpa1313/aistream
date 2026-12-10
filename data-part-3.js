@@ -221408,7 +221408,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "one-ride-too-far",
  "platform": "dramaticaiaso",
  "episodes": 40,
- "cover": "https://dramadog.app/c/31722.webp",
+ "cover": "https://imgup.uk/i/sIQMYjZW.jpg",
  "description": "Trapped in an unfulfilling marriage, Eleanor never expected to crave her husband's young, irresistible… All 40 episodes free, no ads, no sign-up.",
  "about": "Trapped in an unfulfilling marriage, Eleanor never expected to crave her husband's young, irresistible… All 40 episodes free, no ads, no sign-up.",
  "genres": [],
