@@ -23,3 +23,9 @@ triplelift.com, 14851, RESELLER
 pubmatic.com, 162270, RESELLER
 google.com, pub-2441454515104767, RESELLER, f08c47fec0942fa0
 google.com, pub-2441454515104767, DIRECT, f08c47fec0942fa0
+rubiconproject.com, 25188, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 17962, RESELLER, 0bfd66d529a55807
+media.net, 8CU5H76IF, DIRECT
+onetag.com, 7cd9d7c7c13ff36, DIRECT
+onetag.com, 9383f01b6e69310, RESELLER
+smartadserver.com, 4577-OB, RESELLER, 060d053dcf45cbf3
