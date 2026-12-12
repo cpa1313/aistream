@@ -209220,7 +209220,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "elevator-of-lust",
  "platform": "loveshots",
  "episodes": 30,
- "cover": "https://watchdramareels.com/k/455236-720.webp",
+ "cover": "https://myimgs.org/storage/images/103357/455236-720.webp",
  "description": "Trapped in a sexless marriage for three years, Alice finds herself pinned against her husband's younger brother Ryan in a broken elevator—and as her husband stands just feet away, Ryan's hands and body claim her in ways her husband never has, culminating in a secret that doesn't end when the…",
  "about": "",
  "genres": [],
@@ -209228,7 +209228,9 @@ window.DB_DRAMAS_P3.push(
  "releaseDate": "",
  "dubbed": false,
  "source": "dramadunyam",
- "urls": [],
+ "urls": [
+ 
+ ],
  "dateAdded": "2026-11-18T09:25:36Z"
 },
 {
