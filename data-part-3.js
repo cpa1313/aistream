@@ -170106,23 +170106,7 @@ window.DB_DRAMAS_P3.push(
  "urls": [],
  "dateAdded": "2026-11-18T09:25:36Z"
 },
-{
- "id": 492597,
- "title": "Falling for My Sister's Ex",
- "slug": "falling-for-my-sister-s-ex",
- "platform": "dramawave",
- "episodes": 11,
- "cover": "https://watchdramareels.com/k/492597-720.webp",
- "description": "When Noah vows to punish his sister's cheating ex, Ethan, he never expects to fall for him. Their fiery clashes spark a secret romance, but lies and betrayal threaten both families. Torn between loyalty and desire, Noah must choose love or family.",
- "about": "",
- "genres": [],
- "rating": null,
- "releaseDate": "",
- "dubbed": false,
- "source": "dramadunyam",
- "urls": [],
- "dateAdded": "2026-11-18T09:25:36Z"
-},
+
 {
  "id": 492596,
  "title": "Exposed in Church, Pregnant by the Mafia King",
