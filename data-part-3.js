@@ -220178,7 +220178,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "forced-to-be-helen-of-troy",
  "platform": "dramaticaiaso",
  "episodes": 55,
- "cover": "https://dramadog.app/c/31803.webp",
+ "cover": "https://i1.wp.com/dramadog.app/c/33533.webp",
  "description": "Tricked by her beautiful twin Helen into marrying King Menelaus, Phoebe suffers his hatred for her sister's… All 55 episodes free, no ads, no sign-up.",
  "about": "Tricked by her beautiful twin Helen into marrying King Menelaus, Phoebe suffers his hatred for her sister's… All 55 episodes free, no ads, no sign-up.",
  "genres": [],
