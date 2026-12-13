@@ -85,14 +85,7 @@ window.DB_DRAMAS_P4.push(
   "dubbed": false,
   "source": "spicydrama.stream",
   "urls": [
-   "https://video-v6.mydramawave.com/vt/cfb962ba-46db-4885-99f4-9b4503222871/h264-5551551e-f09f-479d-b6c7-4758003d53a5.m3u8",
-   "https://video-v6.mydramawave.com/vt/dfa01ccd-fcd3-4992-984c-d676f296a708/h264-4e653aa4-fc9d-44a6-98d6-17acd7045bf9.m3u8",
-   "https://video-v6.mydramawave.com/vt/6dffe889-70e0-4b9c-9ea5-f89ff3c00226/h264-1e44e3aa-de08-4d6f-9db6-c3066c6ccec8.m3u8",
-   "https://video-v6.mydramawave.com/vt/3a69eb50-f383-4032-98c7-dc6845fe2b5b/h264-87ad7b28-32ce-4e63-901f-052beb234809.m3u8",
-   "https://video-v6.mydramawave.com/vt/041f20cc-2f1a-4b9b-b725-76cf0c774842/h264-96bf2cac-b78d-4c82-95ed-48ae52ee4b2c.m3u8",
-   "https://video-v6.mydramawave.com/vt/ec4abda6-fbf2-4578-8108-379baf7f21b5/h264-8d93f0e6-f2b3-4d8d-a682-ef7b827c6cb4.m3u8",
-   "https://video-v6.mydramawave.com/vt/df54ed86-3113-480f-97cd-f4e18683afe3/h264-cc09e7d3-aa65-4e6a-b854-a58ba1f76199.m3u8",
-   "https://video-v6.mydramawave.com/vt/c1a57a76-4a82-44d3-a958-4968ab4e610d/h264-949721cf-db8a-4f58-bea2-f9f0844786e1.m3u8",
+   
    "https://cdn2.nsstorage.space/the-dragon-generals-fox-husband/9/en_US/1080p/cf4a25562a758e10/hls/8y7BcYA3vZg.m3u8",
    "https://cdn2.nsstorage.space/the-dragon-generals-fox-husband/10/en_US/1080p/cf4a25562a758e10/hls/8y7BcZM9EWX.m3u8",
    "https://cdn2.nsstorage.space/the-dragon-generals-fox-husband/11/en_US/1080p/cf4a25562a758e10/hls/8y7Bcab4Wm2.m3u8",
