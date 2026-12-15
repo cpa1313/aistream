@@ -1,6 +1,33 @@
 window.DB_DRAMAS_P4=window.DB_DRAMAS_P4||[];
 window.DB_DRAMAS_P4.push(
-
+{
+  "id": "fake-heiress-real-vampire-queen-a-bloody-revenge",
+  "title": "“Fake” Heiress, Real Vampire Queen: A Bloody Revenge",
+  "slug": "fake-heiress-real-vampire-queen-a-bloody-revenge",
+  "platform": "dramatip",
+  "episodes": 10,
+  "cover": "https://static.glimzodf.com/eyJrZXkiOiJ1cGxvYWRzLzIwMjYtMTItMDgvODdiMjE3MzhiOTNjZWQzMzQzZTYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7ImZpdCI6ImNvdmVyIn19fQ==?sign=$11323adfe7d8333c4dfe1aaeceaa52a7cdda9c8ee7e2ef9c8b80d0b517fb25792002f5",
+  "description": "For eighteen years, she bled for her family. They repaid her with chains.\n\nElara Moros, the \"fake\" heiress of House Moros, secretly fed her family's ward with her own heart's blood and carved her bones to shield her three brothers and her fiancé from sunlight and frost poison. Then the real daughter, Lilith, returned — and Elara was thrown into a water dungeon. After seven nights of prophetic dreams showing her death at their hands, she stops begging. She cuts off her family crest, signs the Severance Contract, and accepts a marriage proposal from Vlad Seraph, the ancient ancestor of the abyss whom the entire blood race fears.\n\nWithout her blood, her brothers burn and freeze — yet they still trust Lilith. Until the Crimson Moon Banquet, when Vlad arrives with his new queen. Lilith's holy-water trap backfires spectacularly: it shatters Elara's seal, awakening her as the Origin Pureblood, the blood race's supreme being. Lilith's disguise melts, exposing a manufactured monster draining the brothers' essence and turning the family ward into a hunter portal.\n\nHer brothers' repentance comes too late. As the Grand Bishop's extermination array descends, they sacrifice themselves to atone. Elara slays the Bishop and takes her throne beside Vlad.\n\nShe was never the fake heiress. She was the goddess they bled dry.",
+  "about": "For eighteen years, she bled for her family. They repaid her with chains.\n\nElara Moros, the \"fake\" heiress of House Moros, secretly fed her family's ward with her own heart's blood and carved her bones to shield her three brothers and her fiancé from sunlight and frost poison. Then the real daughter, Lilith, returned — and Elara was thrown into a water dungeon. After seven nights of prophetic dreams showing her death at their hands, she stops begging. She cuts off her family crest, signs the Severance Contract, and accepts a marriage proposal from Vlad Seraph, the ancient ancestor of the abyss whom the entire blood race fears.\n\nWithout her blood, her brothers burn and freeze — yet they still trust Lilith. Until the Crimson Moon Banquet, when Vlad arrives with his new queen. Lilith's holy-water trap backfires spectacularly: it shatters Elara's seal, awakening her as the Origin Pureblood, the blood race's supreme being. Lilith's disguise melts, exposing a manufactured monster draining the brothers' essence and turning the family ward into a hunter portal.\n\nHer brothers' repentance comes too late. As the Grand Bishop's extermination array descends, they sacrifice themselves to atone. Elara slays the Bishop and takes her throne beside Vlad.\n\nShe was never the fake heiress. She was the goddess they bled dry.",
+  "genres": [],
+  "rating": null,
+  "releaseDate": "",
+  "dubbed": false,
+  "source": "dramatip",
+  "urls": [
+   "https://static.glimzodf.com/videos/8633/1080/1/4Eqn2n8SSBLiHuO6.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/2/rHjkZHQ9c_cOQa-i.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/3/l79C4nrgQHxEF8jK.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/4/-RpsIsd8mA2c3EU4.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/5/JeVjSdDnqsQ5HiJZ.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/6/OOYzeLdrkUpWhcSL.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/7/HmN5z8m-i1wqWRmy.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/8/rS7zxKHQBFiWJwFt.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/9/uIXD3f4tzZ1vBruK.m3u8",
+   "https://static.glimzodf.com/videos/8633/1080/10/wbyPCYOa9N8ZxW4v.m3u8"
+  ],
+  "dateAdded": "2026-12-15T03:51:08.548Z"
+ },
 {
   "id": 10583,
   "title": "After 13 No‑Shows, I Married the Godfather",
