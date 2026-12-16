@@ -630,7 +630,7 @@ window.DB_DRAMAS_P4.push(
  "id": 12,
  "title": "The CEO Fell for His Intern",
  "slug": "the-ceo-fell-for-his-intern",
- "platform": "dramawave",
+ "platform": "CEO-12",
  "episodes": 30,
  "cover": "https://i.postimg.cc/6pBQ51x5/Zn-G2p-O9MWXUmi-Gkj8Uu-ZTXKB3Np1Mi-YIzy8yqx-On.png",
  "description": "Sleeping with your boss is one thing. Having to face him at work the next morning? A whole different problem! Desperate to protect her shot at a full-time position, she keeps their night a secret. But his lingering attention, suspicious coworkers, and jealous rivals threaten to expose everything. How long can she keep their secret under wraps?",
