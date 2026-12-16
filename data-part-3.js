@@ -100117,7 +100117,7 @@ window.DB_DRAMAS_P3.push(
  "id": 2,
  "title": "The American Tenant",
  "slug": "the-american-tenant",
- "platform": "spicydrama.stream",
+ "platform": "TAT-002",
  "episodes": 30,
  "cover": "https://i.postimg.cc/kgSTqpxb/1053139.webp",
  "description": "A landlord exploits rent to sexually coerce multiple female tenants into a cycle of abuse.",
