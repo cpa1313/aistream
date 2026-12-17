@@ -215042,23 +215042,7 @@ window.DB_DRAMAS_P3.push(
  "urls": [],
  "dateAdded": "2026-11-18T09:25:36Z"
 },
-{
- "id": 329803,
- "title": "The Outlaw's Hostage: Cuffed to My Ex's Stepfather",
- "slug": "the-outlaw-s-hostage-cuffed-to-my-ex-s-stepfather",
- "platform": "dramawave",
- "episodes": 50,
- "cover": "https://imgup.uk/i/0rZwEp93.webp",
- "description": "\"He sold you. I bought you.\" Traded at the altar, she falls to her ex's stepfather. The cartel king demands one price for keeping her alive: her virginity. Now she's handcuffed, trapped, and completely addicted to his rough touch.",
- "about": "",
- "genres": [],
- "rating": null,
- "releaseDate": "",
- "dubbed": false,
- "source": "dramadunyam",
- "urls": [],
- "dateAdded": "2026-11-18T09:25:36Z"
-},
+
 {
  "id": 329495,
  "title": "Five Alphas Want to Mark Me",
