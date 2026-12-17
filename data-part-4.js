@@ -1,7 +1,49 @@
 window.DB_DRAMAS_P4=window.DB_DRAMAS_P4||[];
 window.DB_DRAMAS_P4.push(
 
-
+{
+  "id": 18,
+  "title": "My Fiancée Said She Didn’t Know Me",
+  "slug": "my-fiancee-said-she-didn-t-know-me",
+  "platform": "spicydrama",
+  "episodes": 25,
+  "cover": "https://imgup.uk/i/k3AJQ75r.webp",
+  "description": "Ethan’s fiancée insists she’s his best friend’s girlfriend. His own family backs her story, and every trace of their relationship vanishes. Just as he questions his sanity, he discovers they’re filming his breakdown for a competition. Now he’s turning the camera on them.",
+  "about": "",
+  "genres": [],
+  "rating": 8.7,
+  "releaseDate": "",
+  "dubbed": false,
+  "source": "spicydrama",
+  "urls": [
+  "https://fulldrama.stream/videos/18/episode1.mp4",
+"https://fulldrama.stream/videos/18/episode2.mp4",
+"https://fulldrama.stream/videos/18/episode3.mp4",
+"https://fulldrama.stream/videos/18/episode4.mp4",
+"https://fulldrama.stream/videos/18/episode5.mp4",
+"https://fulldrama.stream/videos/18/episode6.mp4",
+"https://fulldrama.stream/videos/18/episode7.mp4",
+"https://fulldrama.stream/videos/18/episode8.mp4",
+"https://fulldrama.stream/videos/18/episode9.mp4",
+"https://fulldrama.stream/videos/18/episode10.mp4",
+"https://fulldrama.stream/videos/18/episode11.mp4",
+"https://fulldrama.stream/videos/18/episode12.mp4",
+"https://fulldrama.stream/videos/18/episode13.mp4",
+"https://fulldrama.stream/videos/18/episode14.mp4",
+"https://fulldrama.stream/videos/18/episode15.mp4",
+"https://fulldrama.stream/videos/18/episode16.mp4",
+"https://fulldrama.stream/videos/18/episode17.mp4",
+"https://fulldrama.stream/videos/18/episode18.mp4",
+"https://fulldrama.stream/videos/18/episode19.mp4",
+"https://fulldrama.stream/videos/18/episode20.mp4",
+"https://fulldrama.stream/videos/18/episode21.mp4",
+"https://fulldrama.stream/videos/18/episode22.mp4",
+"https://fulldrama.stream/videos/18/episode23.mp4",
+"https://fulldrama.stream/videos/18/episode24.mp4",
+"https://fulldrama.stream/videos/18/episode25.mp4"
+  ],
+  "dateAdded": "2026-12-17T16:42:19.521Z"
+ },
 {
   "id": 17,
   "title": "The Fake Terminal Wish",
