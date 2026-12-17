@@ -215048,7 +215048,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "the-outlaw-s-hostage-cuffed-to-my-ex-s-stepfather",
  "platform": "dramawave",
  "episodes": 50,
- "cover": "https://watchdramareels.com/k/329803-720.webp",
+ "cover": "https://imgup.uk/i/0rZwEp93.webp",
  "description": "\"He sold you. I bought you.\" Traded at the altar, she falls to her ex's stepfather. The cartel king demands one price for keeping her alive: her virginity. Now she's handcuffed, trapped, and completely addicted to his rough touch.",
  "about": "",
  "genres": [],
@@ -260779,7 +260779,7 @@ window.DB_DRAMAS_P3.push(
  "slug": "the-outlaws-hostage-cuffed-to-my-exs-stepfather",
  "platform": "dramawave",
  "episodes": 50,
- "cover": "https://dramadog.app/c/27401.webp",
+ "cover": "https://imgup.uk/i/0rZwEp93.webp",
  "description": "The Outlaw's Hostage: Cuffed to My Ex's Stepfather is an English short drama in 50 episodes, originally released on DramaWave. It falls under Forbidden Love, Divorce & Exes and Family Drama. Viewers on DramaWave rate it 9.4 out of 10. Every episode is free to watch on DramaDog, with no app or sign-up.",
  "about": "The Outlaw's Hostage: Cuffed to My Ex's Stepfather is an English short drama in 50 episodes, originally released on DramaWave. It falls under Forbidden Love, Divorce & Exes and Family Drama. Viewers on DramaWave rate it 9.4 out of 10. Every episode is free to watch on DramaDog, with no app or sign-up.",
  "genres": [
