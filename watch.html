@@ -218,6 +218,17 @@
             .nav-drop:hover .nav-menu, .nav-drop:focus-within .nav-menu { display: none; }
             .nav-drop.open .nav-menu, .nav-drop.open:hover .nav-menu, .nav-drop.open:focus-within .nav-menu { display: block; }
         }
+        /* ===== CODE search box in the header (between logo and menu) ===== */
+        .code-search { display: flex; align-items: center; gap: 0.4rem; flex: 1 1 auto; max-width: 430px; margin: 0 1.25rem; }
+        .code-search input { flex: 1 1 auto; min-width: 0; width: 100%; padding: 0.55rem 0.9rem; font-size: 0.95rem; background-color: var(--bg-secondary); color: var(--text-primary); border: 1px solid #333; border-radius: 8px; outline: none; transition: border-color 0.2s; font-family: inherit; }
+        .code-search input:focus { border-color: var(--accent); }
+        .code-search button { flex-shrink: 0; padding: 0.55rem 1.1rem; font-size: 0.95rem; font-weight: 600; background-color: var(--accent); color: #ffffff; border: none; border-radius: 8px; cursor: pointer; font-family: inherit; }
+        .code-search button:hover { filter: brightness(1.12); }
+        @media (max-width: 768px) {
+            .code-search { order: 3; flex-basis: 100%; max-width: none; margin: 0.6rem 0 0; }
+            .nav-burger { order: 2; }
+            .main-nav { order: 4; }
+        }
     </style>
 	<!--adskeeper -->
 		<script src="https://jsc.adskeeper.com/site/1125791.js" async></script>
@@ -242,6 +253,10 @@
 <!-- end ads -->
     <header>
         <a class="logo" href="index.html">🎬 DramaStream</a>
+                <form class="code-search" id="codeSearchForm" role="search">
+            <input type="text" id="codeSearchInput" placeholder="Search by CODE here..." autocomplete="off" enterkeyhint="go" aria-label="Search by CODE">
+            <button type="submit" class="code-search-btn">Go</button>
+        </form>
         <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">☰</button>
         <nav class="main-nav" id="mainNav" aria-label="Main menu">
             <a class="nav-link" href="index.html">Home</a>
@@ -261,6 +276,40 @@
         /* Main menu — dropdown lists are built from the live catalog so counts
            always match what is on the site. Genre/platform entries deep-link to
            index.html?genre=… / ?platform=…, which works from the watch page too. */
+        (function codeSearchInit() {
+            /* Header search box (additive): mirrors the existing body search
+               box so both drive the same live grid filter (title, platform,
+               genre) - the header box simply feeds handleSearch(). On the
+               watch page Go hands the text to the home page via the existing
+               ?search= deep link. */
+            var input = document.getElementById('codeSearchInput');
+            var form = document.getElementById('codeSearchForm');
+            if (!input || !form) return;
+            var applySearch = function () {
+                var body = document.getElementById('searchInput');
+                if (body) body.value = input.value;
+                if (typeof handleSearch === 'function') handleSearch();
+            };
+            input.addEventListener('input', applySearch);
+            form.addEventListener('submit', function (ev) {
+                ev.preventDefault();
+                applySearch();
+                var grid = document.getElementById('dramaGrid');
+                if (grid) {
+                    grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                    var q = input.value.trim();
+                    if (q) window.location.href = 'index.html?search=' + encodeURIComponent(q);
+                }
+            });
+            var wanted = new URLSearchParams(window.location.search).get('search');
+            if (wanted) input.value = wanted;
+            document.addEventListener('DOMContentLoaded', function () {
+                var body = document.getElementById('searchInput');
+                if (body) body.addEventListener('input', function () { input.value = body.value; });
+            });
+        })();
+
         (function buildMainMenu() {
             const cat = (typeof dramas !== 'undefined') ? dramas : [];
             const PLATFORM_LABELS = { dramawave:'DramaWave', blinkdrama:'BlinkDrama', yourchannel:'YourChannel', goodshort:'GoodShort', reelshort:'ReelShort', stardust:'Stardust', flickreels:'FlickReels', livoshort:'LivoShort', cinerra:'Cinerra', miraluneshort:'Miralune Short', rivoshort:'RivoShort', joyreels:'JoyReels', idrama:'iDrama', snackshort:'SnackShort', flareflow:'FlareFlow', netshort:'NetShort', meloshort:'MeloShort', moboreels:'MoboReels', vibeshort:'VibeShort', minishort:'MiniShort', shotshort:'ShotShort', dramora:'Dramora', shortmax:'ShortMax', dramabox:'DramaBox', happyshort:'HappyShort' };
