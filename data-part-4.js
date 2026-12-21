@@ -7,7 +7,7 @@ window.DB_DRAMAS_P4.push(
   "slug": "shifter-academy-1-taming-three-wild-mates",
   "platform": "dramabear",
   "episodes": 53,
-  "cover": "https://dramabear.app/c/11070.webp",
+  "cover": "https://imgup.uk/i/7Gn3BuhoHSQr.webp",
   "description": "What could possibly go wrong when a human girl spends mating season at a school full of apex predators?…",
   "about": "What could possibly go wrong when a human girl spends mating season at a school full of apex predators?…",
   "genres": [],
