@@ -1,6 +1,27 @@
 window.DB_DRAMAS_P4=window.DB_DRAMAS_P4||[];
 window.DB_DRAMAS_P4.push(
-
+{
+  "id": 23,
+  "title": "Blind in the Moment, Beloved in Retrospect",
+  "slug": "blind-in-the-moment-beloved-in-retrospect",
+  "platform": "spicydrama",
+  "episodes": 4,
+  "cover": "https://imgup.uk/i/h1Je7l4vIY1Y.jpg",
+  "description": "After Ethan misses Anna's birthday, leaves her waiting two hours in a storm, and chooses Chloe for a gala, Anna reaches her breaking point in the snow when Ethan asks her to take off her custom-made coat and give it to Chloe. She hands over the coat, walks away without his car, and texts a new CEO.",
+  "about": "",
+  "genres": ["CEO","Billionaire Romance","Regret"],
+  "rating": null,
+  "releaseDate": "December 21,2026",
+  "dubbed": false,
+  "source": "spicydrama",
+  "urls": [
+"https://fulldrama.stream/videos/23/episode1.mp4",
+"https://fulldrama.stream/videos/23/episode2.mp4",
+"https://fulldrama.stream/videos/23/episode3.mp4",
+"https://fulldrama.stream/videos/23/episode4.mp4"
+  ],
+  "dateAdded": "2026-12-22T15:12:59.403Z"
+ },
  {
   "id": 11070,
   "title": "Shifter Academy 1: Taming Three Wild Mates",
