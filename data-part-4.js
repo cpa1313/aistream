@@ -16245,7 +16245,7 @@ window.DB_DRAMAS_P4.push(
 
 
 {
-  "id": 23,
+  "id": 24,
   "title": "Blind in the Moment, Beloved in Retrospect",
   "slug": "blind-in-the-moment-beloved-in-retrospect",
   "platform": "spicydrama",
@@ -16259,10 +16259,33 @@ window.DB_DRAMAS_P4.push(
   "dubbed": false,
   "source": "spicydrama",
   "urls": [
-"https://fulldrama.stream/videos/23/episode1.mp4",
-"https://fulldrama.stream/videos/23/episode2.mp4",
-"https://fulldrama.stream/videos/23/episode3.mp4",
-"https://fulldrama.stream/videos/23/episode4.mp4"
+"https://fulldrama.stream/videos/24/episode1.mp4",
+"https://fulldrama.stream/videos/24/episode2.mp4",
+"https://fulldrama.stream/videos/24/episode3.mp4",
+"https://fulldrama.stream/videos/24/episode4.mp4",
+"https://fulldrama.stream/videos/24/episode5.mp4",
+"https://fulldrama.stream/videos/24/episode6.mp4",
+"https://fulldrama.stream/videos/24/episode7.mp4",
+"https://fulldrama.stream/videos/24/episode8.mp4",
+"https://fulldrama.stream/videos/24/episode9.mp4",
+"https://fulldrama.stream/videos/24/episode10.mp4",
+"https://fulldrama.stream/videos/24/episode11.mp4",
+"https://fulldrama.stream/videos/24/episode12.mp4",
+"https://fulldrama.stream/videos/24/episode13.mp4",
+"https://fulldrama.stream/videos/24/episode14.mp4",
+"https://fulldrama.stream/videos/24/episode15.mp4",
+"https://fulldrama.stream/videos/24/episode16.mp4",
+"https://fulldrama.stream/videos/24/episode17.mp4",
+"https://fulldrama.stream/videos/24/episode18.mp4",
+"https://fulldrama.stream/videos/24/episode19.mp4",
+"https://fulldrama.stream/videos/24/episode20.mp4",
+"https://fulldrama.stream/videos/24/episode21.mp4",
+"https://fulldrama.stream/videos/24/episode22.mp4",
+"https://fulldrama.stream/videos/24/episode23.mp4",
+"https://fulldrama.stream/videos/24/episode24.mp4",
+"https://fulldrama.stream/videos/24/episode25.mp4",
+"https://fulldrama.stream/videos/24/episode26.mp4",
+"https://fulldrama.stream/videos/24/episode27.mp4"
   ],
   "dateAdded": "2026-12-22T15:12:59.403Z"
  },
