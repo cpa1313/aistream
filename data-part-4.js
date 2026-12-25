@@ -10,8 +10,7 @@ window.DB_DRAMAS_P4.push(
   "cover": "https://imgup.uk/i/BgBFb49ierD3.webp",
   "description": "During a counter-terrorism mission, Special Forces Major Roken touches a mysterious artifact—and awakens in ancient Sparta, a city enslaved by the Holy Empire. After rescuing Princess Leah with his pistol, he is hailed as the Sun God’s messenger. But an army of 30,000 is approaching, while Sparta has only 3,000 warriors.With iron, gunpowder, and modern tactics, Roken transforms slaves into an unstoppable force. Yet as the Empire closes in, he discovers his arrival may not have been an accident—and victory could trap him in this era forever.Three thousand years later, archaeologists uncover a rusted firearm bearing four words: “Major Roken was here. Sparta’s Iron Messenger is a time travel, historical & palace, fantasy short drama with 44 episodes. Viewers rate it 8.2 out of 10 from 4,500 votes. Watch every episode of Sparta’s Iron Messenger free online on DramaGoo, in HD on your phone or computer, from episode 1 to episode 44. If you enjoy it, browse more time travel dramas below.",
   "about": "",
-  "genres": ["Time Travel","Historical & Palace","Fantasy", "Action & Martial Arts", "
-Rebirth and Time Travel", "Rise to Power","War Epic"],
+  "genres": ["Time Travel","Historical & Palace","Fantasy", "Action & Martial Arts", "Rebirth and Time Travel", "Rise to Power","War Epic"],
   "rating": null,
   "releaseDate": "December 23,2026",
   "dubbed": false,
